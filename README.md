@@ -26,7 +26,7 @@ Open http://127.0.0.1:4173. Use the server instead of opening index.html directl
 
 ## Data
 
-The included snapshot contains **2,359 Powerball draws** (October 4, 2006–October 12, 2026) and **2,090 Mega Millions draws** (October 3, 2006–October 9, 2026). There are no missing scheduled drawing dates within this coverage at retrieval on October 13, 2026, before that evening's Mega Millions drawing.
+The December 12, 2026 snapshot contains 2,384 Powerball draws through December 9 and 2,108 Mega Millions draws through December 11. Coverage begins in October 2006. The countdown follows Eastern time. Results refresh separately when a new snapshot is published.
 
 Sources:
 

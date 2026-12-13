@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-10-13T22:34:32.200Z",
+  "updatedAt": "2026-12-13T01:26:27.243Z",
   "sources": [
     {
       "name": "Texas Lottery",
       "game": "pb",
       "url": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/Winning_Numbers/powerball.csv",
-      "sha256": "6d3210307acc3ee154b7232a3b6e630228cd4af89281b581399a4c5cd00486e6",
-      "retrievedAt": "2026-10-13T22:34:12.394Z"
+      "sha256": "3029668f31de6565ccf417c48808a794dffee4fd05affc7a0c8a990c2b967e82",
+      "retrievedAt": "2026-12-13T01:26:26.979Z"
     },
     {
       "name": "Texas Lottery",
       "game": "mm",
       "url": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/Winning_Numbers/megamillions.csv",
-      "sha256": "0ab51d774efc7737e3403b36d06e01b4a971053b6b0b67b398ec1e16752ea489",
-      "retrievedAt": "2026-10-13T22:34:12.514Z"
+      "sha256": "46f040d715c1e670d4ed0abf9cb2cb14d528a42657f9abe59e66b5d3be96969a",
+      "retrievedAt": "2026-12-13T01:26:27.147Z"
     },
     {
       "name": "Colorado Lottery",
